@@ -19,9 +19,49 @@ import etImg5 from "../assets/expense-tracker/et-5.png";
 import etImg6 from "../assets/expense-tracker/et-6.png";
 import etImg7 from "../assets/expense-tracker/et-7.png";
 
+// E-Book Marketplace gallery screenshots
+import ebookImg1 from "../assets/ebook-marketplace/ebook-1.jpg";
+import ebookImg2 from "../assets/ebook-marketplace/ebook-2.jpg";
+import ebookImg3 from "../assets/ebook-marketplace/ebook-3.jpg";
+import ebookImg4 from "../assets/ebook-marketplace/ebook-4.jpg";
+
 export const projects = [
   {
     id: 1,
+    title: "Multi-Vendor E-Book Marketplace",
+    description:
+      "A full-stack multi-vendor digital bookstore engineered for Ethiopian and international authors, publishers, and readers. Supports multi-currency pricing (ETB & USD), an editorial moderation pipeline, dual-format digital distribution (PDF & EPUB) via protected S3 byte-range streaming, double-entry financial ledgers with automated commission splits, and hierarchical role-based access control.",
+    image: ebookImg1,
+    tags: [
+      "Next.js 14", "React 18", "TypeScript", "Tailwind CSS",
+      "PostgreSQL", "Prisma ORM", "MinIO (S3)", "Redis", "Docker Compose", "Vitest",
+    ],
+    techStack: {
+      backend: [
+        { name: "Next.js Route Handlers", note: "Modular domain services (RBAC, Catalog, Moderation, Orders, Payments, Finance, Library)" },
+        { name: "PostgreSQL 16 + Prisma ORM", note: "Relational schema & double-entry ledgers" },
+        { name: "MinIO (S3)", note: "Protected PDF & EPUB streaming via @aws-sdk/client-s3" },
+        { name: "Redis 7", note: "Caching & session support" },
+        { name: "Zod + Decimal.js + bcryptjs", note: "Validation, exact monetary math & auth" },
+        { name: "Docker Compose + Adminer", note: "Containerized stack & DB management" },
+      ],
+      frontend: [
+        { name: "Next.js 14 (App Router)", note: "SSR & client routing" },
+        { name: "React 18 + TypeScript", note: "Type-safe UI components" },
+        { name: "Tailwind CSS", note: "Responsive styling" },
+        { name: "Lucide Icons", note: "UI iconography" },
+        { name: "Vitest + React Testing Library", note: "Unit & component testing" },
+      ],
+    },
+    githubUrl: "https://github.com/temesgenmeharie/E-Book",
+    liveUrl: null,
+    hasVideo: false,
+    gallery: [ebookImg1, ebookImg2, ebookImg3, ebookImg4],
+    category: "Full Stack",
+    isShowcase: true,
+  },
+  {
+    id: 2,
     title: "Expense Tracker",
     description:
       "A production-grade full-stack personal finance application. Helps users track expenses, manage income streams, set dynamic budgets, and visualize financial health through interactive reports — featuring secure JWT authentication, advanced filtering, custom categorization, and real-time data export.",
@@ -55,7 +95,7 @@ export const projects = [
     isShowcase: true,
   },
   {
-    id: 2,
+    id: 3,
     title: "Pharmacy Inventory Management System",
     description:
       "A full-stack pharmacy management platform built with NestJS and React. Features real-time stock tracking, medicine expiration alerts, prescription sales reporting, supplier management, JWT-secured authentication, AWS S3 file storage, automated reordering, and Swagger API documentation.",
@@ -86,7 +126,7 @@ export const projects = [
     isShowcase: true,
   },
   {
-    id: 3,
+    id: 4,
     title: "Amazon Website Clone",
     description:
       "A full-stack e-commerce platform inspired by Amazon. Features category browsing (Electronics, Clothing, Home & Kitchen, Books, etc.), product search, interactive shopping cart, user sign-in, and responsive product showcases.",
@@ -98,7 +138,7 @@ export const projects = [
     gallery: [amazonCloneImg],
   },
   {
-    id: 4,
+    id: 5,
     title: "Task Manager & Todo List",
     description:
       "A feature-rich task management web application. Supports scheduling tasks with date & time pickers, status filtering ('All Tasks', 'Active', 'Completed'), editing, deleting, and visual completion status.",
@@ -110,7 +150,7 @@ export const projects = [
     gallery: [todolistImg],
   },
   {
-    id: 5,
+    id: 6,
     title: "Real-Time Chat Application",
     description:
       "A sleek real-time messaging application featuring instant group & private messaging, online status indicators, file/media sharing, and dark mode customization built with WebSockets.",
