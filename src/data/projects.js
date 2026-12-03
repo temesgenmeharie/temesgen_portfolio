@@ -28,6 +28,37 @@ import ebookImg4 from "../assets/ebook-marketplace/ebook-4.jpg";
 export const projects = [
   {
     id: 1,
+    title: "Pharmacy Inventory Management System",
+    description:
+      "A full-stack pharmacy management platform built with NestJS and React. Features real-time stock tracking, medicine expiration alerts, prescription sales reporting, supplier management, JWT-secured authentication, AWS S3 file storage, automated reordering, and Swagger API documentation.",
+    image: pimsImg1,
+    tags: [
+      "NestJS", "PostgreSQL", "Prisma ORM",
+      "React 19", "TypeScript", "Tailwind CSS 4",
+    ],
+    techStack: {
+      backend: [
+        { name: "NestJS 10.x", note: "TypeScript Node.js framework" },
+        { name: "PostgreSQL 16", note: "via Prisma ORM" },
+        { name: "JWT + Passport.js", note: "Authentication" },
+        { name: "AWS S3 / MinIO", note: "File storage" },
+      ],
+      frontend: [
+        { name: "React 19 + TypeScript", note: "UI framework" },
+        { name: "Tailwind CSS 4.x", note: "Styling" },
+        { name: "Zustand + React Query", note: "State management" },
+        { name: "Recharts", note: "Charts & analytics" },
+      ],
+    },
+    githubUrl: "https://github.com/temesgenmeharie/PIMS",
+    liveUrl: null,
+    hasVideo: false,
+    gallery: [pimsImg1, pimsImg2, pimsImg3, pimsImg4, pimsImg5, pimsImg6],
+    category: "Full Stack",
+    isShowcase: true,
+  },
+  {
+    id: 2,
     title: "Multi-Vendor E-Book Marketplace",
     description:
       "A full-stack multi-vendor digital bookstore engineered for Ethiopian and international authors, publishers, and readers. Supports multi-currency pricing (ETB & USD), an editorial moderation pipeline, dual-format digital distribution (PDF & EPUB) via protected S3 byte-range streaming, double-entry financial ledgers with automated commission splits, and hierarchical role-based access control.",
@@ -61,7 +92,7 @@ export const projects = [
     isShowcase: true,
   },
   {
-    id: 2,
+    id: 3,
     title: "Expense Tracker",
     description:
       "A production-grade full-stack personal finance application. Helps users track expenses, manage income streams, set dynamic budgets, and visualize financial health through interactive reports — featuring secure JWT authentication, advanced filtering, custom categorization, and real-time data export.",
@@ -91,37 +122,6 @@ export const projects = [
     liveUrl: null,
     hasVideo: false,
     gallery: [etImg1, etImg2, etImg3, etImg4, etImg5, etImg6, etImg7],
-    category: "Full Stack",
-    isShowcase: true,
-  },
-  {
-    id: 3,
-    title: "Pharmacy Inventory Management System",
-    description:
-      "A full-stack pharmacy management platform built with NestJS and React. Features real-time stock tracking, medicine expiration alerts, prescription sales reporting, supplier management, JWT-secured authentication, AWS S3 file storage, automated reordering, and Swagger API documentation.",
-    image: pimsImg1,
-    tags: [
-      "NestJS", "PostgreSQL", "Prisma ORM",
-      "React 19", "TypeScript", "Tailwind CSS 4",
-    ],
-    techStack: {
-      backend: [
-        { name: "NestJS 10.x", note: "TypeScript Node.js framework" },
-        { name: "PostgreSQL 16", note: "via Prisma ORM" },
-        { name: "JWT + Passport.js", note: "Authentication" },
-        { name: "AWS S3 / MinIO", note: "File storage" },
-      ],
-      frontend: [
-        { name: "React 19 + TypeScript", note: "UI framework" },
-        { name: "Tailwind CSS 4.x", note: "Styling" },
-        { name: "Zustand + React Query", note: "State management" },
-        { name: "Recharts", note: "Charts & analytics" },
-      ],
-    },
-    githubUrl: "https://github.com/temesgenmeharie/PIMS",
-    liveUrl: null,
-    hasVideo: false,
-    gallery: [pimsImg1, pimsImg2, pimsImg3, pimsImg4, pimsImg5, pimsImg6],
     category: "Full Stack",
     isShowcase: true,
   },
