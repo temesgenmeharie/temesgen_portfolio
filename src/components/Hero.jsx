@@ -146,9 +146,9 @@ export default function Hero({ onDownloadCvRequest }) {
             {/* Avatar */}
             <div className="relative w-52 h-52 md:w-64 md:h-64 rounded-full overflow-hidden border-[6px] border-white shadow-2xl z-10 bg-[var(--card-bg)]">
               <img
-                src="/profile-placeholder.png"
+                src="/profile.jpg"
                 alt="Temesgen Meharie"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </div>
