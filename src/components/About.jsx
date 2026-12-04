@@ -17,9 +17,29 @@ export default function About() {
       <div className="section-container relative z-10">
         <div className="flex flex-col lg:flex-row gap-16 items-center">
 
-          {/* Left Column: Text Content */}
+          {/* Left Column: Profile Image */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="lg:w-1/2 w-full"
+          >
+            <div className="relative mx-auto max-w-xl">
+              <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-blue-500/20 via-transparent to-emerald-400/20 blur-2xl pointer-events-none" />
+              <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-[#161a2c]/60 backdrop-blur-xl shadow-2xl">
+                <img
+                  src="/about-workspace.png"
+                  alt="Developer workspace setup"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Right Column: Text Content */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -40,26 +60,6 @@ export default function About() {
               </p>
             </div>
 
-          </motion.div>
-
-          {/* Right Column: Profile Image */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="lg:w-1/2 w-full"
-          >
-            <div className="relative mx-auto max-w-xl">
-              <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-blue-500/20 via-transparent to-emerald-400/20 blur-2xl pointer-events-none" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-[#161a2c]/60 backdrop-blur-xl shadow-2xl">
-                <img
-                  src="/about-workspace.png"
-                  alt="Developer workspace setup"
-                  className="aspect-[4/3] w-full object-cover"
-                />
-              </div>
-            </div>
           </motion.div>
 
         </div>
