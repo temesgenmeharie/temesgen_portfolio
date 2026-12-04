@@ -10,6 +10,17 @@
     content="Temesgen Meharie — Front-end and full-stack web developer. Building modern, accessible, and maintainable web experiences using React and modern web technologies." />
   <meta name="author" content="Temesgen Meharie" />
   <meta name="theme-color" content="#0b0a10" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('theme') !== 'light') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
