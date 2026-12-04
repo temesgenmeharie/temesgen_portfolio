@@ -19,19 +19,19 @@ export default function About() {
 
           {/* Left Column: Profile Image */}
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.1 }}
             className="lg:w-1/2 w-full"
           >
             <div className="relative mx-auto max-w-xl">
               <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-blue-500/20 via-transparent to-emerald-400/20 blur-2xl pointer-events-none" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-[#161a2c]/60 backdrop-blur-xl shadow-2xl">
+              <div className="relative z-10 overflow-hidden rounded-[2rem] border border-slate-200 dark:border-white/10 bg-slate-900 shadow-2xl">
                 <img
                   src="/about-workspace.png"
                   alt="Developer workspace setup"
-                  className="aspect-[4/3] w-full object-cover"
+                  className="block aspect-[4/3] w-full object-cover rounded-[2rem]"
                 />
               </div>
             </div>
