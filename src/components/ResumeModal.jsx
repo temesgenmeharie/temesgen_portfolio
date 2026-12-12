@@ -175,52 +175,50 @@ export default function ResumeModal({ isOpen, onClose }) {
                   >
                     {/* Resume Header */}
                     <div className="text-center pb-6 border-b border-gray-200 dark:border-white/10">
-                      <h3 className="text-3xl font-bold text-black dark:text-white mb-2">
-                        Temesgen Meharie
+                      <h3 className="text-3xl font-bold text-black dark:text-white mb-1">
+                        TEMESGEN MEHARIE
                       </h3>
-                      <p className="text-blue-600 dark:text-blue-400 font-semibold text-lg mb-3">
-                        Full Stack Software Engineer
+                      <p className="text-blue-600 dark:text-blue-400 font-semibold text-base mb-3">
+                        FULL STACK SOFTWARE ENGINEER
                       </p>
-                      <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-                        <span>📍 Addis Ababa, Ethiopia</span>
-                        <span>📱 +251 985 250 001</span>
-                        <span>✉️ temesgenmeharie71@gmail.com</span>
+                      <div className="flex flex-wrap justify-center gap-3 text-xs text-gray-600 dark:text-gray-400">
+                        <span>Addis Ababa, Ethiopia</span>
+                        <span>|</span>
+                        <span>+251 985 250 001</span>
+                        <span>|</span>
+                        <span>temesgenmeharie71@gmail.com</span>
+                        <span>|</span>
+                        <span>github.com/temesgenmeharie</span>
                       </div>
                     </div>
 
                     {/* Professional Summary */}
                     <div>
-                      <h4 className="text-lg font-bold text-black dark:text-white mb-3">
+                      <h4 className="text-sm font-bold text-black dark:text-white mb-2 uppercase tracking-wide border-b border-gray-300 dark:border-gray-700 pb-2">
                         Professional Summary
                       </h4>
-                      <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
-                        Full Stack Software Engineer with 2 years of experience developing web applications
-                        across frontend, backend, database, and deployment layers. Builds TypeScript-based
-                        solutions with React, Next.js, Node.js, and NestJS, backed by PostgreSQL and Redis.
-                        Experienced in REST API development, authentication and role-based access control,
-                        data modeling, Docker-based environments, and technical documentation. Has delivered
-                        end-to-end inventory and business application projects, with a focus on maintainable
-                        architecture, reliable workflows, and secure data handling.
+                      <p className="text-gray-700 dark:text-gray-300 text-xs leading-relaxed">
+                        Full Stack Software Engineer with 2 years of experience developing web applications across frontend, backend, database, and deployment layers. Builds TypeScript-based solutions with React, Next.js, Node.js, and NestJS, backed by PostgreSQL and Redis. Experienced in REST API development, authentication and role-based access control, data modeling, Docker-based environments, and technical documentation. Has delivered end-to-end inventory and business application projects, with a focus on maintainable architecture, reliable workflows, and secure data handling.
                       </p>
                     </div>
 
                     {/* Technical Skills */}
                     <div>
-                      <h4 className="text-lg font-bold text-black dark:text-white mb-3">
+                      <h4 className="text-sm font-bold text-black dark:text-white mb-2 uppercase tracking-wide border-b border-gray-300 dark:border-gray-700 pb-2">
                         Technical Skills
                       </h4>
-                      <div className="space-y-2 text-sm">
+                      <div className="space-y-1.5 text-xs">
                         <p>
                           <span className="font-semibold text-black dark:text-white">Languages:</span>
                           <span className="text-gray-700 dark:text-gray-300"> TypeScript, JavaScript, Python, SQL</span>
                         </p>
                         <p>
                           <span className="font-semibold text-black dark:text-white">Frontend:</span>
-                          <span className="text-gray-700 dark:text-gray-300"> React, Next.js, HTML5, CSS3, Tailwind CSS, Vite</span>
+                          <span className="text-gray-700 dark:text-gray-300"> React, Next.js, HTML5, CSS3, Tailwind CSS, Vite, Zustand, TanStack Query, React Hook Form</span>
                         </p>
                         <p>
                           <span className="font-semibold text-black dark:text-white">Backend & APIs:</span>
-                          <span className="text-gray-700 dark:text-gray-300"> Node.js, Express.js, NestJS, FastAPI, RESTful APIs, JWT</span>
+                          <span className="text-gray-700 dark:text-gray-300"> Node.js, Express.js, NestJS, FastAPI, RESTful APIs, JWT authentication, Swagger / OpenAPI</span>
                         </p>
                         <p>
                           <span className="font-semibold text-black dark:text-white">Data & Storage:</span>
@@ -230,72 +228,85 @@ export default function ResumeModal({ isOpen, onClose }) {
                           <span className="font-semibold text-black dark:text-white">DevOps & Tools:</span>
                           <span className="text-gray-700 dark:text-gray-300"> Docker, Docker Compose, Nginx, Git, GitHub, Linux</span>
                         </p>
+                        <p>
+                          <span className="font-semibold text-black dark:text-white">Engineering:</span>
+                          <span className="text-gray-700 dark:text-gray-300"> Domain-Driven Design, RBAC, database design, debugging, testing, technical documentation, Agile</span>
+                        </p>
                       </div>
                     </div>
 
                     {/* Professional Experience */}
                     <div>
-                      <h4 className="text-lg font-bold text-black dark:text-white mb-3">
+                      <h4 className="text-sm font-bold text-black dark:text-white mb-2 uppercase tracking-wide border-b border-gray-300 dark:border-gray-700 pb-2">
                         Professional Experience
                       </h4>
                       <div>
-                        <h5 className="font-semibold text-black dark:text-white mb-1">
-                          Software Developer @ Information Network Security Administration (INSA)
+                        <h5 className="font-semibold text-black dark:text-white text-sm">
+                          Software Developer | Information Network Security Administration (INSA) | 2024 – Present
                         </h5>
-                        <p className="text-gray-500 dark:text-gray-400 text-xs mb-2">2024 – Present</p>
-                        <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 text-sm">
-                          <li>Develop and maintain full-stack software applications</li>
-                          <li>Design and implement application features based on functional requirements</li>
-                          <li>Collaborate with development team members to troubleshoot issues</li>
-                          <li>Work with Docker-based development environments</li>
-                          <li>Prepare and maintain technical documentation</li>
+                        <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 text-xs mt-2">
+                          <li>Develop and maintain full-stack software applications, contributing to frontend development, backend implementation, API integration, and database operations.</li>
+                          <li>Design and implement application features based on functional requirements, emphasizing maintainable code, reliable workflows, and consistent system behavior.</li>
+                          <li>Collaborate with development team members to troubleshoot technical issues, debug applications, and improve existing functionality.</li>
+                          <li>Work with Docker-based development environments and contribute to application deployment and configuration.</li>
+                          <li>Prepare and maintain technical documentation to support system development, testing, and maintenance.</li>
                         </ul>
                       </div>
                     </div>
 
                     {/* Selected Projects */}
                     <div>
-                      <h4 className="text-lg font-bold text-black dark:text-white mb-3">
+                      <h4 className="text-sm font-bold text-black dark:text-white mb-2 uppercase tracking-wide border-b border-gray-300 dark:border-gray-700 pb-2">
                         Selected Projects
                       </h4>
-                      <div className="space-y-4">
+                      <div className="space-y-3">
                         <div>
-                          <h5 className="font-semibold text-black dark:text-white">
-                            Pharmacy Inventory Management System
+                          <h5 className="font-semibold text-black dark:text-white text-sm">
+                            Pharmacy Inventory Management System | NestJS, React 19, TypeScript, PostgreSQL, Prisma
                           </h5>
-                          <p className="text-gray-600 dark:text-gray-400 text-xs mb-2">
-                            NestJS, React 19, TypeScript, PostgreSQL, Prisma
-                          </p>
-                          <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 text-sm">
-                            <li>Designed multi-branch pharmacy management with DDD</li>
-                            <li>Implemented ledger-based stock tracking and FEFO inventory</li>
-                            <li>Built JWT-based authentication with role-based dashboards</li>
+                          <ul className="list-disc list-inside space-y-0.5 text-gray-700 dark:text-gray-300 text-xs mt-1">
+                            <li>Designed a multi-branch pharmacy management application using Domain-Driven Design, with workflows for procurement, supplier management, branch transfers, inventory, and prescription sales reporting.</li>
+                            <li>Implemented ledger-based stock tracking, FEFO inventory handling, expiration alerts, and automated reordering workflows to support traceable inventory operations.</li>
+                            <li>Built JWT-based authentication and role-based dashboards for Cashier, Manager, and Auditor roles; documented REST APIs with Swagger and configured Docker-based services including Nginx, Redis/BullMQ, and MinIO.</li>
                           </ul>
                         </div>
                         <div>
-                          <h5 className="font-semibold text-black dark:text-white">
-                            Multi-Vendor E-Book Marketplace
+                          <h5 className="font-semibold text-black dark:text-white text-sm">
+                            Multi-Vendor E-Book Marketplace | Next.js 14, React 18, TypeScript, Tailwind CSS, PostgreSQL
                           </h5>
-                          <p className="text-gray-600 dark:text-gray-400 text-xs mb-2">
-                            Next.js 14, React 18, TypeScript, Tailwind CSS, PostgreSQL
-                          </p>
-                          <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 text-sm">
-                            <li>Digital publishing marketplace for authors and readers</li>
-                            <li>Implemented editorial moderation and S3-compatible delivery</li>
-                            <li>Built double-entry financial ledger for commission allocation</li>
+                          <ul className="list-disc list-inside space-y-0.5 text-gray-700 dark:text-gray-300 text-xs mt-1">
+                            <li>Developed a digital publishing marketplace for Ethiopian and international authors, publishers, and readers, including ETB and USD pricing and PDF/EPUB book delivery.</li>
+                            <li>Implemented editorial moderation workflows, protected S3-compatible file delivery with byte-range streaming, and double-entry financial ledger logic for marketplace commission allocation.</li>
+                          </ul>
+                        </div>
+                        <div>
+                          <h5 className="font-semibold text-black dark:text-white text-sm">
+                            Expense Tracker | FastAPI, React 18, PostgreSQL, SQLAlchemy, Tailwind CSS
+                          </h5>
+                          <ul className="list-disc list-inside space-y-0.5 text-gray-700 dark:text-gray-300 text-xs mt-1">
+                            <li>Built a personal finance application for expense tracking, multiple income streams, and configurable budgets.</li>
+                            <li>Implemented JWT-protected access, categorized financial reporting, advanced filtering, and data export.</li>
                           </ul>
                         </div>
                       </div>
                     </div>
 
-                    {/* Education */}
+                    {/* Education, Training & Languages */}
                     <div>
-                      <h4 className="text-lg font-bold text-black dark:text-white mb-3">
-                        Education
+                      <h4 className="text-sm font-bold text-black dark:text-white mb-2 uppercase tracking-wide border-b border-gray-300 dark:border-gray-700 pb-2">
+                        Education, Training & Languages
                       </h4>
-                      <p className="text-gray-700 dark:text-gray-300 text-sm">
-                        <span className="font-semibold">BSc in Computer Science</span> | Arba Minch University | 2021 – 2024
-                      </p>
+                      <div className="space-y-1 text-xs text-gray-700 dark:text-gray-300">
+                        <p>
+                          <span className="font-semibold">BSc in Computer Science</span> | Arba Minch University | 2021 – 2024
+                        </p>
+                        <p>
+                          <span className="font-semibold">Training:</span> Fundamental Programming – Udacity; Dereja Academy Accelerator Program (DAAP)
+                        </p>
+                        <p>
+                          <span className="font-semibold">Languages:</span> Amharic (Native), English (Proficient)
+                        </p>
+                      </div>
                     </div>
                   </motion.div>
                 )}
