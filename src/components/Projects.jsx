@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { FiGithub, FiBox, FiExternalLink, FiImage } from "react-icons/fi";
 import projects from "../data/projects";
@@ -6,6 +6,41 @@ import ShowcaseModal from "./ShowcaseModal";
 
 export default function Projects() {
   const [showcaseProject, setShowcaseProject] = useState(null);
+  const scrollContainerRef = useRef(null);
+  const [isAutoScrolling, setIsAutoScrolling] = useState(true);
+
+  useEffect(() => {
+    if (!scrollContainerRef.current) return;
+
+    const container = scrollContainerRef.current;
+    let animationId;
+
+    const autoScroll = () => {
+      if (isAutoScrolling && container) {
+        container.scrollLeft += 1;
+        // Reset scroll position when reaching the end
+        if (container.scrollLeft >= container.scrollWidth - container.clientWidth) {
+          container.scrollLeft = 0;
+        }
+      }
+      animationId = requestAnimationFrame(autoScroll);
+    };
+
+    animationId = requestAnimationFrame(autoScroll);
+
+    // Pause on hover
+    const handleMouseEnter = () => setIsAutoScrolling(false);
+    const handleMouseLeave = () => setIsAutoScrolling(true);
+
+    container.addEventListener("mouseenter", handleMouseEnter);
+    container.addEventListener("mouseleave", handleMouseLeave);
+
+    return () => {
+      cancelAnimationFrame(animationId);
+      container.removeEventListener("mouseenter", handleMouseEnter);
+      container.removeEventListener("mouseleave", handleMouseLeave);
+    };
+  }, [isAutoScrolling]);
 
   return (
     <>
@@ -29,9 +64,8 @@ export default function Projects() {
             <div className="absolute right-0 top-0 h-full w-16 bg-gradient-to-l from-[#f3f4f6] dark:from-[var(--bg)] to-transparent z-10 pointer-events-none"></div>
 
             {/* Scrollable container */}
-            <div className="overflow-x-auto scrollbar-hide">
+            <div className="overflow-x-auto scrollbar-hide" ref={scrollContainerRef} style={{ scrollBehavior: 'smooth' }}>
               <div className="flex gap-6 pb-4 px-4 w-max">
-            {/* Project Cards */}
             {projects.map((project, i) => (
               <motion.div
                 key={project.id}
