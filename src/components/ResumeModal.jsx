@@ -5,13 +5,15 @@ import resumePdf from "../assets/resume.pdf";
 
 export default function ResumeModal({ isOpen, onClose }) {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [isLoading, setIsLoading] = useState(false);
 
-  // Simple password verification (in production, use proper backend auth)
-  const RESUME_PASSWORD = "temesgen123";
+  // Credentials - update these with your actual email and password
+  const CORRECT_EMAIL = "temesgenmeharie71@gmail.com";
+  const CORRECT_PASSWORD = "temesgen123";
 
   const handlePasswordSubmit = (e) => {
     e.preventDefault();
@@ -20,12 +22,23 @@ export default function ResumeModal({ isOpen, onClose }) {
 
     // Simulate network delay
     setTimeout(() => {
-      if (password === RESUME_PASSWORD) {
+      if (email === CORRECT_EMAIL && password === CORRECT_PASSWORD) {
         setIsAuthenticated(true);
+        setEmail("");
+        setPassword("");
+        setIsLoading(false);
+      } else if (email !== CORRECT_EMAIL && password === CORRECT_PASSWORD) {
+        setError("Invalid email address. Please try again.");
+        setEmail("");
+        setPassword("");
+        setIsLoading(false);
+      } else if (email === CORRECT_EMAIL && password !== CORRECT_PASSWORD) {
+        setError("Invalid password. Please try again.");
         setPassword("");
         setIsLoading(false);
       } else {
-        setError("Invalid password. Please try again.");
+        setError("Invalid email or password. Please try again.");
+        setEmail("");
         setPassword("");
         setIsLoading(false);
       }
@@ -34,6 +47,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
   const handleClose = () => {
     setIsAuthenticated(false);
+    setEmail("");
     setPassword("");
     setError("");
     onClose();
@@ -112,11 +126,26 @@ export default function ResumeModal({ isOpen, onClose }) {
                         Authentication Required
                       </h3>
                       <p className="text-gray-600 dark:text-gray-400 text-sm mb-6">
-                        Please enter the password to view my resume
+                        Please enter your email and password to view the resume
                       </p>
                     </div>
 
                     <form onSubmit={handlePasswordSubmit} className="w-full max-w-xs space-y-4">
+                      {/* Email Input */}
+                      <div>
+                        <input
+                          type="email"
+                          value={email}
+                          onChange={(e) => {
+                            setEmail(e.target.value);
+                            if (error) setError("");
+                          }}
+                          placeholder="Enter your email"
+                          className="w-full px-4 py-3 border border-gray-300 dark:border-white/20 rounded-lg bg-white dark:bg-white/5 text-black dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-all"
+                          disabled={isLoading}
+                        />
+                      </div>
+
                       {/* Password Input */}
                       <div className="relative">
                         <input
@@ -126,7 +155,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                             setPassword(e.target.value);
                             if (error) setError("");
                           }}
-                          placeholder="Enter password"
+                          placeholder="Enter your password"
                           className="w-full px-4 py-3 border border-gray-300 dark:border-white/20 rounded-lg bg-white dark:bg-white/5 text-black dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-all"
                           disabled={isLoading}
                         />
@@ -153,7 +182,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                       {/* Submit Button */}
                       <button
                         type="submit"
-                        disabled={!password || isLoading}
+                        disabled={!email || !password || isLoading}
                         className="w-full py-3 bg-blue-600 hover:bg-blue-700 disabled:bg-gray-400 dark:disabled:bg-gray-600 text-white font-semibold rounded-lg transition-colors disabled:cursor-not-allowed"
                       >
                         {isLoading ? "Verifying..." : "Unlock Resume"}
@@ -161,7 +190,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
                       {/* Help text */}
                       <p className="text-xs text-gray-500 dark:text-gray-400 text-center mt-4">
-                        💡 Hint: Use your first name + "123"
+                        💡 Use your email and password to access the resume
                       </p>
                     </form>
                   </motion.div>
