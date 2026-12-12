@@ -133,7 +133,7 @@ export const projects = [
     image: amazonCloneImg,
     tags: ["React", "Node.js", "Tailwind CSS"],
     githubUrl: "https://github.com/temesgenmeharie/amazon-frontend-clone.git",
-    liveUrl: "https://amazon-frontend-clone-phi.vercel.app",
+    liveUrl: null,
     hasVideo: false,
     gallery: [amazonCloneImg],
   },
