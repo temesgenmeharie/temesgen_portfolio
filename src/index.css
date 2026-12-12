@@ -197,3 +197,17 @@
   border-radius: 9999px;
   white-space: nowrap;
 }
+
+/* Gallery Marquee Animation */
+@keyframes scroll-horizontal {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-horizontal {
+  animation: scroll-horizontal 20s linear infinite;
+}
