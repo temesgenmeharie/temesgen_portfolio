@@ -66,6 +66,16 @@
     @apply max-w-6xl mx-auto px-6 md:px-12;
     /* Constrained width to fix gap */
   }
+
+  /* Hide scrollbar while keeping scrolling functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
 }
 
 /* Custom Scrollbar */

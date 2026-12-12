@@ -22,8 +22,16 @@ export default function Projects() {
             </p>
           </div>
 
-          {/* Project Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+          {/* Horizontal Scrolling Marquee Container */}
+          <div className="relative w-full overflow-hidden">
+            {/* Gradient overlays */}
+            <div className="absolute left-0 top-0 h-full w-16 bg-gradient-to-r from-[#f3f4f6] dark:from-[var(--bg)] to-transparent z-10 pointer-events-none"></div>
+            <div className="absolute right-0 top-0 h-full w-16 bg-gradient-to-l from-[#f3f4f6] dark:from-[var(--bg)] to-transparent z-10 pointer-events-none"></div>
+
+            {/* Scrollable container */}
+            <div className="overflow-x-auto scrollbar-hide">
+              <div className="flex gap-6 pb-4 px-4 w-max">
+            {/* Project Cards */}
             {projects.map((project, i) => (
               <motion.div
                 key={project.id}
@@ -31,7 +39,7 @@ export default function Projects() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-white dark:bg-[var(--card-bg)] rounded-[20px] p-6 shadow-sm flex flex-col group h-full border border-gray-100 dark:border-white/5 hover:shadow-md transition-shadow"
+                className="bg-white dark:bg-[var(--card-bg)] rounded-[20px] p-6 shadow-sm flex flex-col group h-full border border-gray-100 dark:border-white/5 hover:shadow-md transition-shadow flex-shrink-0 w-80"
               >
                 {/* Card Header */}
                 <div className="flex items-center gap-3 mb-4">
@@ -126,6 +134,8 @@ export default function Projects() {
                 </div>
               </motion.div>
             ))}
+              </div>
+            </div>
           </div>
 
           {/* Global Action Button */}
