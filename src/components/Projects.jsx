@@ -66,7 +66,7 @@ export default function Projects() {
             {/* Scrollable container */}
             <div className="overflow-x-auto scrollbar-hide" ref={scrollContainerRef} style={{ scrollBehavior: 'smooth' }}>
               <div className="flex gap-6 pb-4 px-4 w-max">
-            {projects.map((project, i) => (
+            {projects.filter(p => p.featured).map((project, i) => (
               <motion.div
                 key={project.id}
                 initial={{ opacity: 0, y: 20 }}
@@ -189,21 +189,21 @@ export default function Projects() {
         </div>
       </section>
 
-      {/* ALL PROJECTS SECTION WITH GALLERY MARQUEES */}
+      {/* FEATURED PROJECTS SECTION WITH GALLERY MARQUEES */}
       <section id="all-projects" className="py-24 bg-white dark:bg-[var(--card-bg)] transition-colors duration-300">
         <div className="section-container">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-normal mb-3 text-blue-500">
-              All Projects
+              Featured Projects
             </h2>
             <p className="text-gray-600 dark:text-[var(--text-muted)] max-w-2xl mx-auto text-sm">
-              Complete portfolio of all my projects with image galleries
+              My most significant projects showcasing technical expertise with detailed galleries
             </p>
           </div>
 
           {/* Projects Grid with Gallery Marquees */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {projects.map((project) => (
+            {projects.filter(p => p.featured).map((project) => (
               <div
                 key={project.id}
                 className="bg-[#f3f4f6] dark:bg-[var(--bg)] rounded-[20px] p-6 shadow-sm border border-gray-100 dark:border-white/5 hover:shadow-md transition-shadow flex flex-col h-full"

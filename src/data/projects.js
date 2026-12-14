@@ -56,10 +56,11 @@ export const projects = [
     gallery: [pimsImg1, pimsImg2, pimsImg3, pimsImg4, pimsImg5, pimsImg6],
     category: "Full Stack",
     isShowcase: true,
+    featured: true,
   },
   {
     id: 2,
-    title: "Multi-Vendor E-Book Marketplace",
+    title: "Ethiopian E-Book Marketplace Platform",
     description:
       "A full-stack multi-vendor digital bookstore engineered for Ethiopian and international authors, publishers, and readers. Supports multi-currency pricing (ETB & USD), an editorial moderation pipeline, dual-format digital distribution (PDF & EPUB) via protected S3 byte-range streaming, double-entry financial ledgers with automated commission splits, and hierarchical role-based access control.",
     image: ebookImg1,
@@ -90,10 +91,11 @@ export const projects = [
     gallery: [ebookImg1, ebookImg2, ebookImg3, ebookImg4],
     category: "Full Stack",
     isShowcase: true,
+    featured: true,
   },
   {
     id: 3,
-    title: "Expense Tracker",
+    title: "Personal Finance Expense Tracker",
     description:
       "A production-grade full-stack personal finance application. Helps users track expenses, manage income streams, set dynamic budgets, and visualize financial health through interactive reports — featuring secure JWT authentication, advanced filtering, custom categorization, and real-time data export.",
     image: etImg1,
@@ -124,10 +126,11 @@ export const projects = [
     gallery: [etImg1, etImg2, etImg3, etImg4, etImg5, etImg6, etImg7],
     category: "Full Stack",
     isShowcase: true,
+    featured: true,
   },
   {
     id: 4,
-    title: "Amazon Website Clone",
+    title: "E-Commerce Shopping Platform",
     description:
       "A full-stack e-commerce platform inspired by Amazon. Features category browsing (Electronics, Clothing, Home & Kitchen, Books, etc.), product search, interactive shopping cart, user sign-in, and responsive product showcases.",
     image: amazonCloneImg,
@@ -139,7 +142,7 @@ export const projects = [
   },
   {
     id: 5,
-    title: "Task Manager & Todo List",
+    title: "Task Management & Todo List Application",
     description:
       "A feature-rich task management web application. Supports scheduling tasks with date & time pickers, status filtering ('All Tasks', 'Active', 'Completed'), editing, deleting, and visual completion status.",
     image: todolistImg,
@@ -151,7 +154,7 @@ export const projects = [
   },
   {
     id: 6,
-    title: "Real-Time Chat Application",
+    title: "Real-Time Chat Messaging Application",
     description:
       "A sleek real-time messaging application featuring instant group & private messaging, online status indicators, file/media sharing, and dark mode customization built with WebSockets.",
     image: chatappImg,
